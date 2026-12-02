@@ -5011,13 +5011,13 @@
     "phone": "(08) 9303 4144",
     "directions_url": "https://maps.google.com/maps?cid=8784696795780155813",
     "hours": {
-      "Sunday": "0:00 am - 11:59 pm",
-      "Monday": "0:00 am - 11:59 pm",
-      "Tuesday": "0:00 am - 11:59 pm",
-      "Wednesday": "0:00 am - 11:59 pm",
-      "Thursday": "0:00 am - 11:59 pm",
-      "Friday": "0:00 am - 11:59 pm",
-      "Saturday": "0:00 am - 11:59 pm"
+      "Sunday": "06:00 am - 11:59 pm",
+      "Monday": "06:00 am - 11:59 pm",
+      "Tuesday": "06:00 am - 11:59 pm",
+      "Wednesday": "06:00 am - 11:59 pm",
+      "Thursday": "06:00 am - 11:59 pm",
+      "Friday": "06:00 am - 11:59 pm",
+      "Saturday": "06:00 am - 11:59 pm"
     },
     "services": []
   },
@@ -16477,13 +16477,13 @@
     "phone": null,
     "directions_url": null,
     "hours": {
-      "Sunday": "am -  pm",
-      "Monday": "am -  pm",
-      "Tuesday": "am -  pm",
-      "Wednesday": "am -  pm",
-      "Thursday": "am -  pm",
-      "Friday": "am -  pm",
-      "Saturday": "am -  pm"
+      "Sunday": "07:00 am - 10:00 pm",
+      "Monday": "07:00 am - 10:00 pm",
+      "Tuesday": "07:00 am - 10:00 pm",
+      "Wednesday": "07:00 am - 10:00 pm",
+      "Thursday": "07:00 am - 10:00 pm",
+      "Friday": "07:00 am - 10:00 pm",
+      "Saturday": "07:00 am - 10:00 pm"
     },
     "services": []
   },
@@ -25135,13 +25135,13 @@
     "phone": "08  9386 3040",
     "directions_url": "https://maps.google.com/maps?cid=8100897986894291941",
     "hours": {
-      "Sunday": "7:00 am - 7:00 pm",
-      "Monday": "7:00 am - 7:00 pm",
-      "Tuesday": "7:00 am - 7:00 pm",
-      "Wednesday": "7:00 am - 7:00 pm",
-      "Thursday": "7:00 am - 7:00 pm",
-      "Friday": "7:00 am - 7:00 pm",
-      "Saturday": "7:00 am - 7:00 pm"
+      "Sunday": "7:00 am - 8:00 pm",
+      "Monday": "7:00 am - 8:00 pm",
+      "Tuesday": "7:00 am - 8:00 pm",
+      "Wednesday": "7:00 am - 8:00 pm",
+      "Thursday": "7:00 am - 8:00 pm",
+      "Friday": "7:00 am - 8:00 pm",
+      "Saturday": "7:00 am - 8:00 pm"
     },
     "services": []
   },
@@ -25153,13 +25153,13 @@
     "phone": "(08) 6363 9810",
     "directions_url": null,
     "hours": {
-      "Sunday": "7:00 am - 9:00 pm",
-      "Monday": "7:00 am - 9:00 pm",
-      "Tuesday": "7:00 am - 9:00 pm",
-      "Wednesday": "7:00 am - 9:00 pm",
-      "Thursday": "7:00 am - 9:00 pm",
-      "Friday": "7:00 am - 9:00 pm",
-      "Saturday": "7:00 am - 9:00 pm"
+      "Sunday": "6:00 am - 10:00 pm",
+      "Monday": "6:00 am - 10:00 pm",
+      "Tuesday": "6:00 am - 10:00 pm",
+      "Wednesday": "6:00 am - 10:00 pm",
+      "Thursday": "6:00 am - 10:00 pm",
+      "Friday": "6:00 am - 10:00 pm",
+      "Saturday": "6:00 am - 10:00 pm"
     },
     "services": []
   },
